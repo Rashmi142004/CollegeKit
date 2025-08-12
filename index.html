@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CollegeKit — Student Templates & Notes</title>
+  <style>
+    :root{--accent:#5b21b6;--muted:#6b7280}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;color:#111}
+    .container{max-width:980px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .logo{display:flex;gap:12px;align-items:center}
+    .hero{display:grid;grid-template-columns:1fr;gap:20px;margin-top:28px}
+    .card{border-radius:10px;padding:18px;border:1px solid #e6e6e6;background:#fff}
+    .product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:18px}
+    .btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none;display:inline-block}
+    footer{margin-top:36px;padding:20px 0;color:var(--muted);font-size:14px}
+    @media(min-width:800px){.hero{grid-template-columns:1fr 420px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div style="width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,#7c3aed,#06b6d4)"></div>
+        <div>
+          <strong>CollegeKit</strong>
+          <div style="font-size:13px;color:var(--muted)">Templates & Study Tools for Indian Students</div>
+        </div>
+      </div>
+      <nav style="display:flex;gap:12px;align-items:center">
+        <a href="#products" style="color:var(--muted);text-decoration:none">Products</a>
+        <a href="#how" style="color:var(--muted);text-decoration:none">How it works</a>
+        <a href="#contact" class="btn">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1 style="margin:0;font-size:28px">Ready-made templates & notes — save hours every week</h1>
+        <p style="color:var(--muted);margin-top:8px">Resumes, project templates, exam notes, planners — editable files students actually use. Instant download. Cheap prices.</p>
+
+        <div style="margin-top:16px;display:flex;gap:10px;align-items:center">
+          <a href="#products" class="btn">Browse Products</a>
+          <a href="#demo" style="color:var(--muted);text-decoration:none">See sample</a>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <strong>Popular bundle</strong>
+          <div style="color:var(--muted);margin-top:6px">Resume + Internship Email + 5 Project Templates</div>
+          <div style="margin-top:12px"><a class="btn" href="#buy">Buy for ₹199</a></div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <strong style="display:block">Quick Order</strong>
+        <form id="order" style="margin-top:10px;display:flex;flex-direction:column;gap:8px">
+          <input placeholder="Your name" required style="padding:10px;border-radius:8px;border:1px solid #ddd">
+          <input placeholder="WhatsApp number" required style="padding:10px;border-radius:8px;border:1px solid #ddd">
+          <select required style="padding:10px;border-radius:8px;border:1px solid #ddd">
+            <option value="">Choose product</option>
+            <option>Resume + Cover letter (₹99)</option>
+            <option>Project Template Pack (₹79)</option>
+            <option>Exam Notes — Commerce (₹149)</option>
+          </select>
+          <button type="submit" class="btn">Send Request via WhatsApp</button>
+        </form>
+        <div style="font-size:13px;color:var(--muted);margin-top:12px">Instant delivery after payment. UPI / Paytm / Google Pay accepted.</div>
+      </aside>
+    </section>
+
+    <section id="products" style="margin-top:26px">
+      <h3>Top Products</h3>
+      <div class="product-grid">
+        <div class="card">
+          <strong>Resume + Internship Email</strong>
+          <div style="color:var(--muted);margin-top:6px">Editable Word & Canva versions. ATS-friendly.</div>
+          <div style="margin-top:12px"><a class="btn" href="#buy">Buy — ₹99</a></div>
+        </div>
+
+        <div class="card">
+          <strong>Project Report Template</strong>
+          <div style="color:var(--muted);margin-top:6px">Structured 25-page template for B.Com projects.</div>
+          <div style="margin-top:12px"><a class="btn" href="#buy">Buy — ₹149</a></div>
+        </div>
+
+        <div class="card">
+          <strong>Exam Revision Pack</strong>
+          <div style="color:var(--muted);margin-top:6px">One-page notes + 100 important questions.</div>
+          <div style="margin-top:12px"><a class="btn" href="#buy">Buy — ₹129</a></div>
+        </div>
+
+        <div class="card">
+          <strong>Study Planner & Budget Sheet</strong>
+          <div style="color:var(--muted);margin-top:6px">Google Sheets planner for study and monthly finance.</div>
+          <div style="margin-top:12px"><a class="btn" href="#buy">Buy — ₹79</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" style="margin-top:26px">
+      <h3>How it works</h3>
+      <ol style="color:var(--muted)">
+        <li>Choose product and pay via UPI / Gumroad.</li>
+        <li>Instant download link or WhatsApp delivery.</li>
+        <li>Edit and use — we provide help for first-time buyers.</li>
+      </ol>
+    </section>
+
+    <section id="contact" style="margin-top:20px;display:flex;gap:14px;align-items:center;justify-content:space-between">
+      <div>
+        <strong>Questions?</strong>
+        <div style="color:var(--muted)">WhatsApp: <a href="tel:+91-9870502735">+91 98705 02735</a></div>
+        <div style="color:var(--muted)">Email: <a href="mailto:r2299799@gmail.com">r2299799@gmail.com</a></div>
+      </div>
+      <div style="color:var(--muted)">© CollegeKit • Built with care</div>
+    </section>
+
+    <footer>
+      Built as a demo. We will replace product links with your Gumroad/Payhip links and set up payment flow.
+    </footer>
+  </div>
+  <script>
+    document.getElementById('order').addEventListener('submit',function(e){
+      e.preventDefault();
+      const name=this.querySelector('input').value;
+      const phone=this.querySelectorAll('input')[1].value;
+      const prod=this.querySelector('select').value;
+      const message=`Hi, I am ${name}. I want ${prod}. My number is ${phone}.`;
+      window.open('https://wa.me/+91'+phone+'?text='+encodeURIComponent(message),'_blank');
+    });
+  </script>
+</body>
+</html>
